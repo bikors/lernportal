@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16
+- Pridaný gramatický test E: 48 otázok, záverečné opakovanie pred Schularbeit vrátane častých pravopisných a gramatických chýb. Zachované existujúce testy.
+
 ## 1.0 – 2026-12-15
 Pracovné označenie verzie; zatiaľ bez release tagu.
 - Vytvorený verejný repozitár bikors/lernportal a aktivovaný GitHub Pages.
