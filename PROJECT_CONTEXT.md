@@ -1,6 +1,6 @@
 # Lernportal – projektový kontext
 
-Stav: 2026-12-15, verzia 1.0 (pracovné označenie, nie Git tag).
+Stav: 2026-12-16, verzia 1.0 (pracovné označenie, nie Git tag).
 
 ## Cieľ
 Jednoduchá rodinná vzdelávacia platforma pre žiakov rakúskej Mittelschule. Interaktívne cvičenia majú nahradiť tlačené testy tam, kde to dáva pedagogický zmysel. Pracovným jazykom s rodičom je slovenčina; zadania pre žiakov sú spravidla v nemčine, pri angličtine podľa učiva.
@@ -19,6 +19,7 @@ Jednoduchá rodinná vzdelávacia platforma pre žiakov rakúskej Mittelschule. 
 |---|---|
 | index.html | Hlavná stránka, odkazy Deutsch a Englisch, placeholder Mathematik |
 | grammatik-d.html | 40 otázok, tri možnosti, bodovanie a farebné opravy, opakovanie celého testu |
+| grammatik-e.html | 48 otázok, záverečné opakovanie pred Schularbeit, výber odpovedí |
 | english-vocabulary-01.html | 38 prekladov DE → EN, písanie, náhodné poradie, opakovanie iba chýb alebo celého testu |
 
 Výsledky sú v pamäti aktuálnej stránky; obnovenie stránky ich môže vymazať. Neodosielajú sa rodičovi ani na server. Správne odpovede sú súčasťou verejného zdrojového kódu; nejde o zabezpečený skúškový systém.
