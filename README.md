@@ -6,6 +6,7 @@ Interaktívne vzdelávacie cvičenia pre rakúsku Mittelschule. Statický web op
 
 ## Aktuálny stav – 1.0
 - [Deutsch – Grammatiktraining D](https://bikors.github.io/lernportal/grammatik-d.html): 40 otázok s výberom odpovede.
+- [Deutsch – Grammatiktraining E](https://bikors.github.io/lernportal/grammatik-e.html): 48 Fragen zur Schularbeit (16.12.2026).
 - [English – Vocabulary 01](https://bikors.github.io/lernportal/english-vocabulary-01.html): 38 písaných prekladov a opakovanie chýb.
 - Mathematik: zatiaľ plánované.
 
